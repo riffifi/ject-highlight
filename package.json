@@ -1,0 +1,13 @@
+{
+  "name": "ject-highlight",
+  "version": "0.1.0",
+  "description": "Ject syntax highlighting for Markdown and Shiki",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "exports": { ".": "./index.mjs", "./grammar": "./ject.tmLanguage.json" },
+  "bin": { "ject-highlight": "./cli.mjs" },
+  "scripts": { "test": "node --test test.mjs" },
+  "repository": { "type": "git", "url": "https://github.com/riffifi/ject-highlight.git" },
+  "dependencies": { "markdown-it": "15.0.3", "shiki": "4.6.1" }
+}
